@@ -1,0 +1,13 @@
+{
+  "name": "siwat_v1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "firebase": "^12.2.1",
+    "firebase-admin": "^13.5.0"
+  }
+}
